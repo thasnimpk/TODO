@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+
+.thin-scrollbar{
+    scrollbar-width:thin;
+    scrollbar-color: #a0aea039 transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar{
+    width: 6px;
+    height: 6px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+background-color: #a0aec000;
+border-radius: 4px;
+}
+.thin-scrollbar::-webkit-scrollbar-track{
+    background: transparent;
+}
+.thin-scrollbar::-webkit-scrollbar{
+    width: 6px;
+    height: 6px;
+    background: transparent;
+}
+.thin-scrollbar::-webkit-scrollbar-thumb{
+    background-color: #a0aec000;
+    border-radius: 4px;
+    border: 1px solid transparent;
+
+}
+.thin-scrollbar::-webkit-scrollbar-track{
+    background: transparent;
+}
+.thin-scrollbar::-webkit-scrollbar-button{
+    display: none;
+    width: 0;
+    height: 0;
+}
+.thin-scrollbar::-webkit-scrollbar-corner{
+    background: transparent;
+}
